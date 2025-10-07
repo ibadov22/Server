@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<!-- Windows tətbiqi olduğu üçün WinExe -->
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<!-- Windows platforması üçün -->
+		<UseWindowsForms>true</UseWindowsForms>
+		<!-- Windows Forms istifadəsini aktiv et -->
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="System.Drawing.Common" Version="9.0.9" />
+	</ItemGroup>
+
+</Project>
